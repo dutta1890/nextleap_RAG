@@ -1,0 +1,32 @@
+{
+  "query_id": "q_20261216_174442Z_848829",
+  "query_redacted": "[REDACTED - PII]",
+  "pii_detected": true,
+  "pii_categories": [
+    "pan"
+  ],
+  "route": "refuse",
+  "classification": {
+    "intent": "pii",
+    "fact_type": null,
+    "scheme": null,
+    "plan": null,
+    "confidence": 1.0
+  },
+  "candidates": [],
+  "threshold": null,
+  "best_score": null,
+  "not_in_sources": true,
+  "citation_url": null,
+  "source_as_of": null,
+  "llm": {
+    "provider": "templated",
+    "model": null,
+    "latency_ms": null
+  },
+  "prompt_hashes": {},
+  "validation": {},
+  "used_chunks": [],
+  "answer": "I can't process that request because it appears to contain personal information (PAN, Aadhaar, folio, phone, email, or OTP). I won't retrieve or log it. That question is out of scope — I only answer factual questions about HDFC Mutual Fund schemes from the source corpus. https://www.amfiindia.com/investor-education",
+  "created_at": "2026-12-16T17:44:42Z"
+}

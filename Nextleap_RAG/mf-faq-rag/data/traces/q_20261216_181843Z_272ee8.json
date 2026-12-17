@@ -1,0 +1,30 @@
+{
+  "query_id": "q_20261216_181843Z_272ee8",
+  "query_redacted": "expense ratio",
+  "pii_detected": false,
+  "pii_categories": [],
+  "route": "clarify",
+  "classification": {
+    "intent": "factual",
+    "fact_type": "expense_ratio",
+    "scheme": null,
+    "plan": null,
+    "confidence": 0.7
+  },
+  "candidates": [],
+  "threshold": null,
+  "best_score": null,
+  "not_in_sources": true,
+  "citation_url": null,
+  "source_as_of": null,
+  "llm": {
+    "provider": "templated",
+    "model": null,
+    "latency_ms": null
+  },
+  "prompt_hashes": {},
+  "validation": {},
+  "used_chunks": [],
+  "answer": "Which HDFC Mutual Fund scheme are you asking about — Large Cap, Flexi Cap, ELSS Tax Saver, or Mid Cap Fund? I can't pick one for you.",
+  "created_at": "2026-12-16T18:18:43Z"
+}

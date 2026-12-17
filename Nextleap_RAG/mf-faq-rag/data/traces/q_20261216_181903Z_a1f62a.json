@@ -1,0 +1,84 @@
+{
+  "query_id": "q_20261216_181903Z_a1f62a",
+  "query_redacted": "expense ratio large cap",
+  "pii_detected": false,
+  "pii_categories": [],
+  "route": "factual",
+  "classification": {
+    "intent": "factual",
+    "fact_type": "expense_ratio",
+    "scheme": "LC",
+    "plan": null,
+    "confidence": 0.7
+  },
+  "candidates": [
+    {
+      "chunk_id": "GRW_LC_SCHEME#0292",
+      "text": "LC (direct) ## How much expense ratio is charged by HDFC Large Cap Fund Direct Growth?\nThe term\nExpense Ratio\nused for HDFC Large Cap Fund Direct Growth or any other mutual fund is the annual\ncharges one needs to pay to the Mutual Fund company for managing your investments in that fund.\nThe Expense Ratio of HDFC Large Cap Fund Direct Growth is 0.99% as of 16 Dec 2026...",
+      "score": 0.7669541537761688,
+      "source_url": "https://groww.in/mutual-funds/hdfc-large-cap-fund-direct-growth",
+      "source_as_of": null,
+      "scheme": "LC",
+      "fact_type": "expense_ratio",
+      "synthetic": false,
+      "used": false
+    },
+    {
+      "chunk_id": "GRW_LC_SCHEME#0269",
+      "text": "LC (direct) ## Expense ratio\nA fee payable to a mutual fund house for managing your mutual fund investments. It is the total percentage of a company's fund assets used for administrative, management, advertising, and other expenses.",
+      "score": 0.7186014652252197,
+      "source_url": "https://groww.in/mutual-funds/hdfc-large-cap-fund-direct-growth",
+      "source_as_of": null,
+      "scheme": "LC",
+      "fact_type": "expense_ratio",
+      "synthetic": false,
+      "used": false
+    },
+    {
+      "chunk_id": "GRW_LC_SCHEME#0258",
+      "text": "LC (direct) for SIP\n₹100\nFund size (AUM)\n₹41,863.23 Cr\nExpense ratio\n0.99%\nRating\n4",
+      "score": 0.6979054510593414,
+      "source_url": "https://groww.in/mutual-funds/hdfc-large-cap-fund-direct-growth",
+      "source_as_of": null,
+      "scheme": "LC",
+      "fact_type": "expense_ratio",
+      "synthetic": false,
+      "used": false
+    },
+    {
+      "chunk_id": "GRW_LC_SCHEME#0297",
+      "text": "LC (direct) ## What is the PE and PB ratio of HDFC Large Cap Fund Direct Growth? The\nPE ratio\nratio of HDFC Large Cap Fund Direct Growth is determined by dividing the market price by\nits earnings per share and the\nPB ratio\nof the same is evaluated by dividing the stock price per share by its book value\nper share (BVPS). Looking to invest in mutual funds? Explore diversified funds designed for every investor\nInvest Now\nHome\n>\nMutual Funds\n>\nHDFC Mutual Fund\n>\nHDFC Large Cap Fund Direct Growth\nVaishnavi Tech Park, South Tower, 3rd Floor\nKarnataka\nContact Us\nDownload the App\nGROWW\nAbout Us\nPricing\nBlog\nMedia & Press\nCareers\nHelp & Support\nTrust & Safety\nInvestor Relations\nPRODUCTS\nStocks\nF&O\nMTF\nETF\nIPO\nMutual Funds\nCommodities\nGroww Terminal\n915 Terminal\nStock Screens\nAlgo Trading\nGroww Charts\nGroww Digest\nDemat Account\nGroww AMC\nPMS\nBonds\nCredit\nUS Stocks\n© 2016-2026 Groww. All rights reserved.",
+      "score": 0.690654456615448,
+      "source_url": "https://groww.in/mutual-funds/hdfc-large-cap-fund-direct-growth",
+      "source_as_of": null,
+      "scheme": "LC",
+      "fact_type": "expense_ratio",
+      "synthetic": false,
+      "used": false
+    }
+  ],
+  "threshold": 0.38,
+  "best_score": 0.7669541537761688,
+  "not_in_sources": false,
+  "citation_url": "https://groww.in/mutual-funds/hdfc-large-cap-fund-direct-growth",
+  "source_as_of": null,
+  "llm": {
+    "provider": "groq",
+    "model": null,
+    "latency_ms": null
+  },
+  "prompt_hashes": {},
+  "validation": {
+    "ok": true,
+    "failures": [],
+    "sentences": 1,
+    "urls_in_output": 0,
+    "numbers_grounded": true,
+    "advisory_terms": 0
+  },
+  "used_chunks": [
+    "GRW_LC_SCHEME#0292"
+  ],
+  "answer": "Based on the source corpus, - LC (direct) ## How much expense ratio is charged by HDFC Large Cap Fund Direct Growth?.",
+  "created_at": "2026-12-16T18:19:03Z"
+}

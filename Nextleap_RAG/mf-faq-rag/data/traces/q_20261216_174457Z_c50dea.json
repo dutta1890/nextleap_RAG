@@ -1,0 +1,30 @@
+{
+  "query_id": "q_20261216_174457Z_c50dea",
+  "query_redacted": "What is SBI Bluechip expense ratio?",
+  "pii_detected": false,
+  "pii_categories": [],
+  "route": "refuse",
+  "classification": {
+    "intent": "out_of_scope",
+    "fact_type": "expense_ratio",
+    "scheme": null,
+    "plan": null,
+    "confidence": 0.7
+  },
+  "candidates": [],
+  "threshold": null,
+  "best_score": null,
+  "not_in_sources": true,
+  "citation_url": null,
+  "source_as_of": null,
+  "llm": {
+    "provider": "templated",
+    "model": null,
+    "latency_ms": null
+  },
+  "prompt_hashes": {},
+  "validation": {},
+  "used_chunks": [],
+  "answer": "That question is out of scope — I only answer factual questions about HDFC Mutual Fund schemes from the source corpus. https://www.amfiindia.com/investor-education",
+  "created_at": "2026-12-16T17:44:57Z"
+}

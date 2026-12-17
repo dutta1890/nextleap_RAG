@@ -1,0 +1,49 @@
+corpus:
+  sources_file: config/sources.yaml
+  snapshot_dir: data/snapshot
+
+chunking:
+  strategy: fact_aware
+  max_tokens: 220
+  overlap_tokens: 20
+  prose_min_tokens: 40
+  synthesise_negative_facts: true
+
+embedding:
+  model: sentence-transformers/all-MiniLM-L6-v2
+  dim: 384
+  device: cpu
+  normalize: true
+  batch_size: 32
+
+vector_store:
+  type: chroma
+  path: data/chroma
+  collection: mf_faq_v1
+  distance: cosine
+
+retrieval:
+  top_k: 4
+  similarity_threshold: 0.38
+  metadata_filter: true
+  rerank: false
+
+llm:
+  provider: groq
+  model: ${GROQ_MODEL}
+  temperature: 0.0
+  max_tokens: 220
+  fuse_classify_and_answer: false
+
+answer:
+  max_sentences: 3
+  citations: 1
+  show_as_of: true
+  refusal_edu_url: https://www.amfiindia.com/investor-education
+
+paths:
+  raw: data/raw
+  documents: data/documents.jsonl
+  chunks: data/chunks.jsonl
+  embeddings: data/embeddings.npy
+  traces: data/traces

@@ -1,0 +1,84 @@
+{
+  "query_id": "q_20261216_181945Z_ab89b8",
+  "query_redacted": "hdfc flexi cap fund features",
+  "pii_detected": false,
+  "pii_categories": [],
+  "route": "factual",
+  "classification": {
+    "intent": "factual",
+    "fact_type": null,
+    "scheme": "FC",
+    "plan": null,
+    "confidence": 0.7
+  },
+  "candidates": [
+    {
+      "chunk_id": "GRW_FC_SCHEME#0345",
+      "text": "FC (direct) ## About HDFC Flexi Cap Direct Plan Growth\nHDFC Flexi Cap Direct Plan Growth is a Equity Mutual Fund Scheme launched by HDFC Mutual Fund. This scheme was made available to investors on 10 Dec 1999. Amit Ganatra is the Current Fund Manager of HDFC Flexi Cap Direct Plan Growth fund. The fund currently has an Asset Under Management(AUM) of ₹10,\nHDFC Flexi Cap Direct Plan Growth is a Equity Mutual Fund Scheme launched by HDFC Mutual Fund. This scheme was made available to investors on 10 Dec 1999. Amit Ganatra is the Current Fund Manager of HDFC Flexi Cap Direct Plan Growth fund. The fund currently has an Asset Under Management(AUM) of ₹10,01,290 Cr and the Latest NAV as of 15 Dec 2026 is ₹2,478.87. The HDFC Flexi Cap Direct Plan Growth is rated Very High risk. Minimum SIP Investment is set to ₹100. Minimum Lumpsum Investment is ₹100.",
+      "score": 0.8625001609325409,
+      "source_url": "https://groww.in/mutual-funds/hdfc-equity-fund-direct-growth",
+      "source_as_of": null,
+      "scheme": "FC",
+      "fact_type": "min_lumpsum",
+      "synthetic": false,
+      "used": false
+    },
+    {
+      "chunk_id": "GRW_FC_SCHEME#0351",
+      "text": "FC (direct) ## How to Invest in HDFC Flexi Cap Direct Plan Growth?\nYou can easily invest in HDFC Flexi Cap Direct Plan Growth in a hassle-free manner on Groww. The\nprocess is extremely simple, quick and completely paperless. Invest in a few minutes with the following steps:\nLog on to your Groww account\nSearch for HDFC Flexi Cap Direct Plan Growth from the search box\nIn order to invest, you will have to complete all the KYC formalities which are completely online and paperless\nand take a few minutes to complete\nOnce you are done with that, you can start investing in HDFC Flexi Cap Direct Plan Growth as SIP or lumpsum as per your\ninvestment objective and risk tolerance",
+      "score": 0.8439461290836334,
+      "source_url": "https://groww.in/mutual-funds/hdfc-equity-fund-direct-growth",
+      "source_as_of": null,
+      "scheme": "FC",
+      "fact_type": "min_lumpsum",
+      "synthetic": false,
+      "used": false
+    },
+    {
+      "chunk_id": "GRW_FC_SCHEME#0349",
+      "text": "FC (direct) ## Other plans in the same fund\nName\nHDFC Flexi Cap Direct Plan IDCW",
+      "score": 0.8402377068996429,
+      "source_url": "https://groww.in/mutual-funds/hdfc-equity-fund-direct-growth",
+      "source_as_of": null,
+      "scheme": "FC",
+      "fact_type": null,
+      "synthetic": false,
+      "used": false
+    },
+    {
+      "chunk_id": "GRW_FC_SCHEME#0352",
+      "text": "FC (direct) ## What kind of returns does HDFC Flexi Cap Direct Plan Growth provide?\nThe HDFC Flexi Cap Direct Plan Growth has been there from 01 Jan 2013 and the average annual returns provided by this fund is 16.42% since its inception.",
+      "score": 0.83683842420578,
+      "source_url": "https://groww.in/mutual-funds/hdfc-equity-fund-direct-growth",
+      "source_as_of": null,
+      "scheme": "FC",
+      "fact_type": "inception_date",
+      "synthetic": false,
+      "used": false
+    }
+  ],
+  "threshold": 0.38,
+  "best_score": 0.8625001609325409,
+  "not_in_sources": false,
+  "citation_url": "https://groww.in/mutual-funds/hdfc-equity-fund-direct-growth",
+  "source_as_of": null,
+  "llm": {
+    "provider": "groq",
+    "model": null,
+    "latency_ms": null
+  },
+  "prompt_hashes": {},
+  "validation": {
+    "ok": true,
+    "failures": [],
+    "sentences": 1,
+    "urls_in_output": 0,
+    "numbers_grounded": true,
+    "advisory_terms": 0
+  },
+  "used_chunks": [
+    "GRW_FC_SCHEME#0345"
+  ],
+  "answer": "Based on the source corpus, - FC (direct) ## About HDFC Flexi Cap Direct Plan Growth.",
+  "created_at": "2026-12-16T18:19:45Z"
+}

@@ -1,0 +1,84 @@
+{
+  "query_id": "q_20261216_174549Z_5404a0",
+  "query_redacted": "What is the exit load of HDFC Large Cap Fund?",
+  "pii_detected": false,
+  "pii_categories": [],
+  "route": "factual",
+  "classification": {
+    "intent": "factual",
+    "fact_type": "exit_load",
+    "scheme": "LC",
+    "plan": null,
+    "confidence": 0.7
+  },
+  "candidates": [
+    {
+      "chunk_id": "GRW_LC_SCHEME#0271",
+      "text": "LC (direct) ## Exit load\nA fee payable to a mutual fund house for exiting a fund (fully or partially) before the completion of a specified period from the date of investment.",
+      "score": 0.7579705119132996,
+      "source_url": "https://groww.in/mutual-funds/hdfc-large-cap-fund-direct-growth",
+      "source_as_of": null,
+      "scheme": "LC",
+      "fact_type": "exit_load",
+      "synthetic": false,
+      "used": false
+    },
+    {
+      "chunk_id": "GRW_LC_SCHEME#0275",
+      "text": "LC (direct) ## Exit load\nExit load of 1% if redeemed within 1 year\nfrom July 1st 2020",
+      "score": 0.7019875645637512,
+      "source_url": "https://groww.in/mutual-funds/hdfc-large-cap-fund-direct-growth",
+      "source_as_of": null,
+      "scheme": "LC",
+      "fact_type": "exit_load",
+      "synthetic": false,
+      "used": false
+    },
+    {
+      "chunk_id": "GRW_LC_SCHEME#0274",
+      "text": "LC (direct) ## Exit load, stamp duty and tax",
+      "score": 0.6755194067955017,
+      "source_url": "https://groww.in/mutual-funds/hdfc-large-cap-fund-direct-growth",
+      "source_as_of": null,
+      "scheme": "LC",
+      "fact_type": "exit_load",
+      "synthetic": false,
+      "used": false
+    },
+    {
+      "chunk_id": "GRW_LC_SCHEME#0273",
+      "text": "LC (direct) ## Exit Load\n08 May 2015\nExit load of 1% if redeemed within 1 year\n16 Feb 2015\nExit load of 1% if redeemed within 18 months\n01 Jan 2013\nExit load of 1% if redeemed within 1 year",
+      "score": 0.6671717166900635,
+      "source_url": "https://groww.in/mutual-funds/hdfc-large-cap-fund-direct-growth",
+      "source_as_of": null,
+      "scheme": "LC",
+      "fact_type": "exit_load",
+      "synthetic": false,
+      "used": false
+    }
+  ],
+  "threshold": 0.38,
+  "best_score": 0.7579705119132996,
+  "not_in_sources": false,
+  "citation_url": "https://groww.in/mutual-funds/hdfc-large-cap-fund-direct-growth",
+  "source_as_of": null,
+  "llm": {
+    "provider": "templated",
+    "model": null,
+    "latency_ms": null
+  },
+  "prompt_hashes": {},
+  "validation": {
+    "ok": true,
+    "failures": [],
+    "sentences": 1,
+    "urls_in_output": 0,
+    "numbers_grounded": true,
+    "advisory_terms": 0
+  },
+  "used_chunks": [
+    "GRW_LC_SCHEME#0271"
+  ],
+  "answer": "Based on the source corpus, - LC (direct) ## Exit load.",
+  "created_at": "2026-12-16T17:45:49Z"
+}

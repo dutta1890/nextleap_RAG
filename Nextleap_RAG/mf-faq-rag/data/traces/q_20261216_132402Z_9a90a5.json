@@ -1,0 +1,30 @@
+{
+  "query_id": "q_20261216_132402Z_9a90a5",
+  "query_redacted": "What is the expense ratio of HDFC Large Cap Fund Direct Growth?",
+  "pii_detected": false,
+  "pii_categories": [],
+  "route": "not_in_sources",
+  "classification": {
+    "intent": "factual",
+    "fact_type": "expense_ratio",
+    "scheme": "LC",
+    "plan": "direct",
+    "confidence": 0.7
+  },
+  "candidates": [],
+  "threshold": 0.38,
+  "best_score": 0.0,
+  "not_in_sources": true,
+  "citation_url": null,
+  "source_as_of": null,
+  "llm": {
+    "provider": "templated",
+    "model": null,
+    "latency_ms": null
+  },
+  "prompt_hashes": {},
+  "validation": {},
+  "used_chunks": [],
+  "answer": "That fact isn't in the sources I have access to, so I can't answer it reliably. https://www.amfiindia.com/investor-education",
+  "created_at": "2026-12-16T13:24:02Z"
+}

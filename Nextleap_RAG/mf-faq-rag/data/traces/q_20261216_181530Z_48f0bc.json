@@ -1,0 +1,30 @@
+{
+  "query_id": "q_20261216_181530Z_48f0bc",
+  "query_redacted": "Should I buy HDFC Mid Cap Fund?",
+  "pii_detected": false,
+  "pii_categories": [],
+  "route": "refuse",
+  "classification": {
+    "intent": "advice",
+    "fact_type": null,
+    "scheme": "MC",
+    "plan": null,
+    "confidence": 0.7
+  },
+  "candidates": [],
+  "threshold": null,
+  "best_score": null,
+  "not_in_sources": true,
+  "citation_url": null,
+  "source_as_of": null,
+  "llm": {
+    "provider": "templated",
+    "model": null,
+    "latency_ms": null
+  },
+  "prompt_hashes": {},
+  "validation": {},
+  "used_chunks": [],
+  "answer": "I'm a facts-only assistant and can't give investment advice or recommendations. For investor education, see https://www.amfiindia.com/investor-education",
+  "created_at": "2026-12-16T18:15:30Z"
+}

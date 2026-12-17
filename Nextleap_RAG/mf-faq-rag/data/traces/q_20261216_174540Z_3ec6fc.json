@@ -1,0 +1,30 @@
+{
+  "query_id": "q_20261216_174540Z_3ec6fc",
+  "query_redacted": "What are the 3-year returns of HDFC Flexi Cap?",
+  "pii_detected": false,
+  "pii_categories": [],
+  "route": "refuse",
+  "classification": {
+    "intent": "performance",
+    "fact_type": null,
+    "scheme": "FC",
+    "plan": null,
+    "confidence": 0.7
+  },
+  "candidates": [],
+  "threshold": null,
+  "best_score": null,
+  "not_in_sources": true,
+  "citation_url": null,
+  "source_as_of": null,
+  "llm": {
+    "provider": "templated",
+    "model": null,
+    "latency_ms": null
+  },
+  "prompt_hashes": {},
+  "validation": {},
+  "used_chunks": [],
+  "answer": "I don't provide returns, CAGR, projections, or performance claims. Please refer to the official factsheet. https://www.amfiindia.com/investor-education",
+  "created_at": "2026-12-16T17:45:40Z"
+}

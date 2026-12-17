@@ -1,0 +1,12 @@
+playwright
+beautifulsoup4
+lxml
+pypdf
+sentence-transformers
+chromadb
+groq
+streamlit
+pyyaml
+numpy
+pytest
+python-dotenv

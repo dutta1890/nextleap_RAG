@@ -1,0 +1,30 @@
+{
+  "query_id": "q_20261216_174505Z_e65fdb",
+  "query_redacted": "What is the expense ratio of HDFC Large Cap Regular plan?",
+  "pii_detected": false,
+  "pii_categories": [],
+  "route": "refuse",
+  "classification": {
+    "intent": "factual",
+    "fact_type": "expense_ratio",
+    "scheme": "LC",
+    "plan": "regular",
+    "confidence": 0.7
+  },
+  "candidates": [],
+  "threshold": null,
+  "best_score": null,
+  "not_in_sources": true,
+  "citation_url": null,
+  "source_as_of": null,
+  "llm": {
+    "provider": "templated",
+    "model": null,
+    "latency_ms": null
+  },
+  "prompt_hashes": {},
+  "validation": {},
+  "used_chunks": [],
+  "answer": "The Regular plan is out of scope — I only have Direct–Growth figures. https://www.amfiindia.com/investor-education",
+  "created_at": "2026-12-16T17:45:05Z"
+}

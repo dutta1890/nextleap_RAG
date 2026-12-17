@@ -1,0 +1,262 @@
+version: 1
+corpus_date: 2026-12-14
+hosts:
+  - hdfcfund.com
+  - sebi.gov.in
+  - amfiindia.com
+  - camsonline.com
+  - mfcentral.com
+  - groww.in
+
+sources:
+  # --- HDFC AMC scheme pages (Direct - Growth) ---
+  # These scheme pages and SID/KIM PDFs are unresolved slugs; they must be
+  # discovered by navigating the AMC scheme list (Phase 1 Step 2). Do not
+  # treat guessed paths as authoritative.
+  - source_key: AMC_LC_SCHEME
+    url: https://www.hdfcfund.com/explore/mutual-funds/hdfc-large-cap-fund/direct
+    type: html
+    scheme: LC
+    plan: direct
+    needs_resolution: true
+    expected_facts:
+      - expense_ratio
+      - min_sip
+      - min_lumpsum
+      - benchmark
+      - riskometer
+      - category
+      - inception_date
+      - fund_manager
+
+  - source_key: AMC_FC_SCHEME
+    url: https://www.hdfcfund.com/explore/mutual-funds/hdfc-flexi-cap-fund/direct
+    type: html
+    scheme: FC
+    plan: direct
+    needs_resolution: true
+    expected_facts:
+      - expense_ratio
+      - min_sip
+      - min_lumpsum
+      - benchmark
+      - riskometer
+      - category
+      - inception_date
+      - fund_manager
+
+  - source_key: AMC_ELSS_SCHEME
+    url: https://www.hdfcfund.com/explore/mutual-funds/hdfc-elss-tax-saver-fund/direct
+    type: html
+    scheme: ELSS
+    plan: direct
+    needs_resolution: true
+    expected_facts:
+      - expense_ratio
+      - min_sip
+      - min_lumpsum
+      - benchmark
+      - riskometer
+      - lock_in
+      - category
+      - inception_date
+      - fund_manager
+
+  - source_key: AMC_MC_SCHEME
+    url: https://www.hdfcfund.com/explore/mutual-funds/hdfc-mid-cap-fund/direct
+    type: html
+    scheme: MC
+    plan: direct
+    needs_resolution: true
+    expected_facts:
+      - expense_ratio
+      - min_sip
+      - min_lumpsum
+      - benchmark
+      - riskometer
+      - category
+      - inception_date
+      - fund_manager
+
+  # --- HDFC AMC SID / KIM PDFs (exit load, lock-in, plan details) ---
+  - source_key: AMC_LC_SID
+    url: https://www.hdfcfund.com/documents/sid/hdfc-large-cap-fund-sid.pdf
+    type: pdf
+    scheme: LC
+    needs_resolution: true
+    expected_facts:
+      - exit_load
+      - expense_ratio
+      - min_sip
+      - min_lumpsum
+
+  - source_key: AMC_FC_SID
+    url: https://www.hdfcfund.com/documents/sid/hdfc-flexi-cap-fund-sid.pdf
+    type: pdf
+    scheme: FC
+    needs_resolution: true
+    expected_facts:
+      - exit_load
+      - expense_ratio
+      - min_sip
+      - min_lumpsum
+
+  - source_key: AMC_ELSS_SID
+    url: https://www.hdfcfund.com/documents/sid/hdfc-elss-tax-saver-fund-sid.pdf
+    type: pdf
+    scheme: ELSS
+    needs_resolution: true
+    expected_facts:
+      - exit_load
+      - lock_in
+      - expense_ratio
+      - min_sip
+
+  - source_key: AMC_MC_SID
+    url: https://www.hdfcfund.com/documents/sid/hdfc-mid-cap-opportunities-fund-sid.pdf
+    type: pdf
+    scheme: MC
+    needs_resolution: true
+    expected_facts:
+      - exit_load
+      - expense_ratio
+      - min_sip
+      - min_lumpsum
+
+  # --- AMC investor services / statements (CAS, account statement) ---
+  - source_key: AMC_CAS
+    url: https://www.hdfcfund.com/services/consolidated-account-statement
+    type: html
+    scheme: null
+    needs_resolution: true
+    expected_facts:
+      - cas
+      - account_stmt
+      - capital_gains_stmt
+
+  - source_key: AMC_CAPITAL_GAINS
+    url: https://www.hdfcfund.com/investor-services/capital-gains-statement
+    type: html
+    scheme: null
+    needs_resolution: true
+    expected_facts:
+      - capital_gains_stmt
+
+  # --- Regulators & intermediaries ---
+  - source_key: SEBI_MF_REGULATIONS
+    url: https://www.sebi.gov.in/legal/regulations/
+    type: html
+    scheme: null
+    needs_resolution: false
+    expected_facts:
+      - category_def
+      - riskometer_def
+
+  - source_key: AMFI_INVESTOR_EDUCATION
+    url: https://www.amfiindia.com/investor-education
+    type: html
+    scheme: null
+    needs_resolution: false
+    expected_facts:
+      - null
+
+  - source_key: CAMS_STATEMENTS
+    url: https://www.camsonline.com/
+    type: html
+    scheme: null
+    needs_resolution: false
+    expected_facts:
+      - cas
+      - account_stmt
+
+  - source_key: MFCENTRAL_STATEMENTS
+    url: https://www.mfcentral.com/
+    type: html
+    scheme: null
+    needs_resolution: false
+    expected_facts:
+      - cas
+      - account_stmt
+
+  # --- HDFC AMC scheme list / landing (for slug discovery) ---
+  - source_key: AMC_SCHEME_LIST
+    url: https://www.hdfcfund.com/explore/mutual-funds/equity
+    type: html
+    scheme: null
+    needs_resolution: false
+    expected_facts:
+      - null
+
+  - source_key: AMC_CONTACT
+    url: https://www.hdfcfund.com/services/contact-us/get-in-touch
+    type: html
+    scheme: null
+    needs_resolution: false
+    expected_facts:
+      - null
+
+  # --- Groww (SEBI-registered distributor; citable per PRD §13) ---
+  - source_key: GRW_AMC_OVERVIEW
+    url: https://groww.in/mutual-funds/amc/hdfc-mutual-funds
+    type: html
+    scheme: null
+    needs_resolution: false
+    expected_facts:
+      - null
+
+  - source_key: GRW_LC_SCHEME
+    url: https://groww.in/mutual-funds/hdfc-large-cap-fund-direct-growth
+    type: html
+    scheme: LC
+    plan: direct
+    needs_resolution: false
+    expected_facts:
+      - expense_ratio
+      - min_sip
+      - min_lumpsum
+      - benchmark
+      - riskometer
+      - category
+
+  - source_key: GRW_FC_SCHEME
+    url: https://groww.in/mutual-funds/hdfc-equity-fund-direct-growth
+    type: html
+    scheme: FC
+    plan: direct
+    needs_resolution: false
+    expected_facts:
+      - expense_ratio
+      - min_sip
+      - min_lumpsum
+      - benchmark
+      - riskometer
+      - category
+
+  - source_key: GRW_ELSS_SCHEME
+    url: https://groww.in/mutual-funds/hdfc-elss-tax-saver-fund-direct-plan-growth
+    type: html
+    scheme: ELSS
+    plan: direct
+    needs_resolution: false
+    expected_facts:
+      - expense_ratio
+      - min_sip
+      - min_lumpsum
+      - benchmark
+      - riskometer
+      - lock_in
+      - category
+
+  - source_key: GRW_MC_SCHEME
+    url: https://groww.in/mutual-funds/hdfc-mid-cap-fund-direct-growth
+    type: html
+    scheme: MC
+    plan: direct
+    needs_resolution: false
+    expected_facts:
+      - expense_ratio
+      - min_sip
+      - min_lumpsum
+      - benchmark
+      - riskometer
+      - category
